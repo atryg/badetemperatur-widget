@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T12:57:12.934Z",
+  "generatedAt": "2026-11-28T20:54:11.354Z",
   "cityKey": "oslo",
   "cityName": "Oslo",
   "municipalities": [
@@ -15,17 +15,17 @@
   ],
   "limit": 5,
   "source": "Badetemperaturer levert av Yr",
-  "updatedAt": "2026-11-28T13:00:00+01:00",
+  "updatedAt": "2026-11-28T21:00:00+01:00",
   "items": [
     {
-      "navn": "Katten",
-      "omrade": "Oslo",
-      "temperatur": 7.3,
-      "maltKlokken": "15:19",
-      "locationId": "1-74129",
-      "latitude": 59.85521,
-      "longitude": 10.78321,
-      "time": "2026-11-23T15:19:59+01:00"
+      "navn": "Bakkestranda",
+      "omrade": "Asker",
+      "temperatur": 7,
+      "maltKlokken": "15:54",
+      "locationId": "1-2872449",
+      "latitude": 59.53593,
+      "longitude": 10.54034,
+      "time": "2026-11-28T15:54:00+01:00"
     },
     {
       "navn": "Tjuvholmen",
@@ -50,12 +50,12 @@
     {
       "navn": "Konglungøya",
       "omrade": "Asker",
-      "temperatur": 4.1875,
-      "maltKlokken": "13:00",
+      "temperatur": 4.0625,
+      "maltKlokken": "21:00",
       "locationId": "1-2313172",
       "latitude": 59.83932,
       "longitude": 10.51272,
-      "time": "2026-11-28T13:00:00+01:00"
+      "time": "2026-11-28T21:00:00+01:00"
     },
     {
       "navn": "Rolfsbukta",
