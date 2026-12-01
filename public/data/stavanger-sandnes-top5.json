@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T15:22:44.605Z",
+  "generatedAt": "2026-12-01T06:50:28.927Z",
   "cityKey": "stavanger-sandnes",
   "cityName": "Stavanger/Sandnes",
   "municipalities": [
@@ -10,17 +10,17 @@
   ],
   "limit": 5,
   "source": "Badetemperaturer levert av Yr",
-  "updatedAt": "2026-11-30T16:01:50+01:00",
+  "updatedAt": "2026-12-01T07:21:40+01:00",
   "items": [
     {
       "navn": "Høleneset",
       "omrade": "Sandnes",
       "temperatur": 10.6,
-      "maltKlokken": "16:01",
+      "maltKlokken": "07:21",
       "locationId": "1-2294055",
       "latitude": 58.90044,
       "longitude": 6.01072,
-      "time": "2026-11-30T16:01:50+01:00"
+      "time": "2026-12-01T07:21:40+01:00"
     },
     {
       "navn": "Roaldsøy",
