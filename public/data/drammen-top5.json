@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T06:50:28.927Z",
+  "generatedAt": "2026-12-04T05:55:23.561Z",
   "cityKey": "drammen",
   "cityName": "Drammen",
   "municipalities": [
@@ -11,47 +11,47 @@
   ],
   "limit": 5,
   "source": "Badetemperaturer levert av Yr",
-  "updatedAt": "2026-12-01T07:37:15+01:00",
+  "updatedAt": "2026-12-04T06:37:32+01:00",
   "items": [
     {
-      "navn": "Bakkestranda",
+      "navn": "Sjøstrand",
       "omrade": "Asker",
       "temperatur": 7,
-      "maltKlokken": "15:54",
-      "locationId": "1-2872449",
-      "latitude": 59.53593,
-      "longitude": 10.54034,
-      "time": "2026-11-28T15:54:00+01:00"
-    },
-    {
-      "navn": "Dulpen",
-      "omrade": "Holmestrand",
-      "temperatur": 6.3,
-      "maltKlokken": "07:37",
-      "locationId": "0-10238",
-      "latitude": 59.49233,
-      "longitude": 10.31529,
-      "time": "2026-12-01T07:37:15+01:00"
-    },
-    {
-      "navn": "Konglungøya",
-      "omrade": "Asker",
-      "temperatur": 4.5625,
-      "maltKlokken": "07:00",
-      "locationId": "1-2313172",
-      "latitude": 59.83932,
-      "longitude": 10.51272,
-      "time": "2026-12-01T07:00:00+01:00"
+      "maltKlokken": "08:30",
+      "locationId": "1-73316",
+      "latitude": 59.79751,
+      "longitude": 10.49165,
+      "time": "2026-12-02T08:30:00+01:00"
     },
     {
       "navn": "Hagemannsparken",
       "omrade": "Holmestrand",
-      "temperatur": 4,
-      "maltKlokken": "14:22",
+      "temperatur": 5,
+      "maltKlokken": "14:14",
       "locationId": "2-11998874",
       "latitude": 59.4796,
       "longitude": 10.32954,
-      "time": "2026-11-30T14:22:00+01:00"
+      "time": "2026-12-03T14:14:00+01:00"
+    },
+    {
+      "navn": "Konglungøya",
+      "omrade": "Asker",
+      "temperatur": 4.8125,
+      "maltKlokken": "05:00",
+      "locationId": "1-2313172",
+      "latitude": 59.83932,
+      "longitude": 10.51272,
+      "time": "2026-12-04T05:00:00+01:00"
+    },
+    {
+      "navn": "Dulpen",
+      "omrade": "Holmestrand",
+      "temperatur": 4.2,
+      "maltKlokken": "06:37",
+      "locationId": "0-10238",
+      "latitude": 59.49233,
+      "longitude": 10.31529,
+      "time": "2026-12-04T06:37:32+01:00"
     },
     {
       "navn": "Nordre Jarlsberg Brygge",

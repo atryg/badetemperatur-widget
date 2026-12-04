@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T06:50:28.927Z",
+  "generatedAt": "2026-12-04T05:55:23.561Z",
   "cityKey": "oslo",
   "cityName": "Oslo",
   "municipalities": [
@@ -15,57 +15,57 @@
   ],
   "limit": 5,
   "source": "Badetemperaturer levert av Yr",
-  "updatedAt": "2026-12-01T07:00:00+01:00",
+  "updatedAt": "2026-12-04T05:00:00+01:00",
   "items": [
     {
-      "navn": "Bakkestranda",
+      "navn": "Sjøstrand",
       "omrade": "Asker",
       "temperatur": 7,
-      "maltKlokken": "15:54",
-      "locationId": "1-2872449",
-      "latitude": 59.53593,
-      "longitude": 10.54034,
-      "time": "2026-11-28T15:54:00+01:00"
+      "maltKlokken": "08:30",
+      "locationId": "1-73316",
+      "latitude": 59.79751,
+      "longitude": 10.49165,
+      "time": "2026-12-02T08:30:00+01:00"
+    },
+    {
+      "navn": "Katten",
+      "omrade": "Oslo",
+      "temperatur": 6,
+      "maltKlokken": "14:50",
+      "locationId": "1-74129",
+      "latitude": 59.85521,
+      "longitude": 10.78321,
+      "time": "2026-12-03T14:50:51+01:00"
     },
     {
       "navn": "Tjuvholmen",
       "omrade": "Oslo",
-      "temperatur": 4.9,
-      "maltKlokken": "18:08",
+      "temperatur": 5.1,
+      "maltKlokken": "06:58",
       "locationId": "1-2254113",
       "latitude": 59.90713,
       "longitude": 10.72218,
-      "time": "2026-11-30T18:08:00+01:00"
-    },
-    {
-      "navn": "Konglungøya",
-      "omrade": "Asker",
-      "temperatur": 4.5625,
-      "maltKlokken": "07:00",
-      "locationId": "1-2313172",
-      "latitude": 59.83932,
-      "longitude": 10.51272,
-      "time": "2026-12-01T07:00:00+01:00"
+      "time": "2026-12-03T06:58:00+01:00"
     },
     {
       "navn": "Rolfsbukta",
       "omrade": "Bærum",
-      "temperatur": 4,
-      "maltKlokken": "09:32",
+      "temperatur": 5,
+      "maltKlokken": "09:40",
       "locationId": "1-2767124",
       "latitude": 59.89294,
       "longitude": 10.63355,
-      "time": "2026-11-26T09:32:00+01:00"
+      "time": "2026-12-03T09:40:00+01:00"
     },
     {
-      "navn": "Sognsvann",
-      "omrade": "Oslo",
-      "temperatur": 0.6,
-      "maltKlokken": "14:45",
-      "locationId": "1-73595",
-      "latitude": 59.97499,
-      "longitude": 10.72891,
-      "time": "2026-11-28T14:45:00+01:00"
+      "navn": "Konglungøya",
+      "omrade": "Asker",
+      "temperatur": 4.8125,
+      "maltKlokken": "05:00",
+      "locationId": "1-2313172",
+      "latitude": 59.83932,
+      "longitude": 10.51272,
+      "time": "2026-12-04T05:00:00+01:00"
     }
   ]
 }
