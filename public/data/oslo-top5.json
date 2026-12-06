@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T22:17:29.966Z",
+  "generatedAt": "2026-12-06T13:26:13.894Z",
   "cityKey": "oslo",
   "cityName": "Oslo",
   "municipalities": [
@@ -15,7 +15,7 @@
   ],
   "limit": 5,
   "source": "Badetemperaturer levert av Yr",
-  "updatedAt": "2026-12-05T22:00:00+01:00",
+  "updatedAt": "2026-12-06T14:00:00+01:00",
   "items": [
     {
       "navn": "Katten",
@@ -26,16 +26,6 @@
       "latitude": 59.85521,
       "longitude": 10.78321,
       "time": "2026-12-03T14:50:51+01:00"
-    },
-    {
-      "navn": "Tjuvholmen",
-      "omrade": "Oslo",
-      "temperatur": 5.7,
-      "maltKlokken": "07:18",
-      "locationId": "1-2254113",
-      "latitude": 59.90713,
-      "longitude": 10.72218,
-      "time": "2026-12-04T07:18:00+01:00"
     },
     {
       "navn": "Det Norske Veritas",
@@ -66,6 +56,16 @@
       "latitude": 59.89294,
       "longitude": 10.63355,
       "time": "2026-12-03T09:40:00+01:00"
+    },
+    {
+      "navn": "Sætre",
+      "omrade": "Asker",
+      "temperatur": 5,
+      "maltKlokken": "08:30",
+      "locationId": "1-59792",
+      "latitude": 59.6819,
+      "longitude": 10.52961,
+      "time": "2026-12-05T08:30:00+01:00"
     }
   ]
 }
