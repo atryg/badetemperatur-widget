@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T15:14:12.314Z",
+  "generatedAt": "2026-12-08T16:40:18.937Z",
   "cityKey": "bergen",
   "cityName": "Bergen",
   "municipalities": [
@@ -7,47 +7,27 @@
   ],
   "limit": 5,
   "source": "Badetemperaturer levert av Yr",
-  "updatedAt": "2026-12-07T15:26:00+01:00",
+  "updatedAt": "2026-12-08T16:56:00+01:00",
   "items": [
     {
       "navn": "Nordnes Sjøbad hovedbasseng",
       "omrade": "Bergen",
-      "temperatur": 35.55999755859375,
-      "maltKlokken": "15:26",
+      "temperatur": 35.32999801635742,
+      "maltKlokken": "16:56",
       "locationId": "0-10120",
       "latitude": 60.39896,
       "longitude": 5.30244,
-      "time": "2026-12-07T15:26:00+01:00"
+      "time": "2026-12-08T16:56:00+01:00"
     },
     {
       "navn": "Nordnes Sjøbad barnebasseng",
       "omrade": "Bergen",
-      "temperatur": 32.57999801635742,
-      "maltKlokken": "15:26",
+      "temperatur": 32.27000045776367,
+      "maltKlokken": "16:56",
       "locationId": "0-10121",
       "latitude": 60.39868,
       "longitude": 5.30321,
-      "time": "2026-12-07T15:26:00+01:00"
-    },
-    {
-      "navn": "Laugaren Badstu",
-      "omrade": "Bergen",
-      "temperatur": 9.7,
-      "maltKlokken": "18:45",
-      "locationId": "0-10261",
-      "latitude": 60.39509,
-      "longitude": 5.30971,
-      "time": "2026-12-02T18:45:06+01:00"
-    },
-    {
-      "navn": "Nordnes Park og Sjøbad",
-      "omrade": "Bergen",
-      "temperatur": 9.220000267028809,
-      "maltKlokken": "15:26",
-      "locationId": "1-2829038",
-      "latitude": 60.39904,
-      "longitude": 5.30262,
-      "time": "2026-12-07T15:26:00+01:00"
+      "time": "2026-12-08T16:56:00+01:00"
     },
     {
       "navn": "Helleneset",
@@ -58,6 +38,16 @@
       "latitude": 60.43513,
       "longitude": 5.27953,
       "time": "2026-12-06T12:01:00+01:00"
+    },
+    {
+      "navn": "Nordnes Park og Sjøbad",
+      "omrade": "Bergen",
+      "temperatur": 5.679999828338623,
+      "maltKlokken": "16:56",
+      "locationId": "1-2829038",
+      "latitude": 60.39904,
+      "longitude": 5.30262,
+      "time": "2026-12-08T16:56:00+01:00"
     }
   ]
 }

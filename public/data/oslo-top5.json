@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T15:14:12.314Z",
+  "generatedAt": "2026-12-08T16:40:18.937Z",
   "cityKey": "oslo",
   "cityName": "Oslo",
   "municipalities": [
@@ -15,18 +15,8 @@
   ],
   "limit": 5,
   "source": "Badetemperaturer levert av Yr",
-  "updatedAt": "2026-12-07T16:00:00+01:00",
+  "updatedAt": "2026-12-08T16:00:00+01:00",
   "items": [
-    {
-      "navn": "Katten",
-      "omrade": "Oslo",
-      "temperatur": 6,
-      "maltKlokken": "14:50",
-      "locationId": "1-74129",
-      "latitude": 59.85521,
-      "longitude": 10.78321,
-      "time": "2026-12-03T14:50:51+01:00"
-    },
     {
       "navn": "Det Norske Veritas",
       "omrade": "Bærum",
@@ -48,16 +38,6 @@
       "time": "2026-12-04T08:37:24+01:00"
     },
     {
-      "navn": "Rolfsbukta",
-      "omrade": "Bærum",
-      "temperatur": 5,
-      "maltKlokken": "09:40",
-      "locationId": "1-2767124",
-      "latitude": 59.89294,
-      "longitude": 10.63355,
-      "time": "2026-12-03T09:40:00+01:00"
-    },
-    {
       "navn": "Sætre",
       "omrade": "Asker",
       "temperatur": 5,
@@ -66,6 +46,26 @@
       "latitude": 59.6819,
       "longitude": 10.52961,
       "time": "2026-12-05T08:30:00+01:00"
+    },
+    {
+      "navn": "Tjuvholmen",
+      "omrade": "Oslo",
+      "temperatur": 4.9,
+      "maltKlokken": "19:16",
+      "locationId": "1-2254113",
+      "latitude": 59.90713,
+      "longitude": 10.72218,
+      "time": "2026-12-07T19:16:00+01:00"
+    },
+    {
+      "navn": "Sørenga sjøbad",
+      "omrade": "Oslo",
+      "temperatur": 3.8,
+      "maltKlokken": "12:32",
+      "locationId": "10-1088746",
+      "latitude": 59.90118,
+      "longitude": 10.75123,
+      "time": "2026-12-06T12:32:00+01:00"
     }
   ]
 }

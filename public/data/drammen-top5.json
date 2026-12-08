@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T15:14:12.314Z",
+  "generatedAt": "2026-12-08T16:40:18.937Z",
   "cityKey": "drammen",
   "cityName": "Drammen",
   "municipalities": [
@@ -11,18 +11,8 @@
   ],
   "limit": 5,
   "source": "Badetemperaturer levert av Yr",
-  "updatedAt": "2026-12-07T16:08:55+01:00",
+  "updatedAt": "2026-12-08T17:34:29+01:00",
   "items": [
-    {
-      "navn": "Dulpen",
-      "omrade": "Holmestrand",
-      "temperatur": 5.2,
-      "maltKlokken": "16:08",
-      "locationId": "0-10238",
-      "latitude": 59.49233,
-      "longitude": 10.31529,
-      "time": "2026-12-07T16:08:55+01:00"
-    },
     {
       "navn": "Sætre",
       "omrade": "Asker",
@@ -32,6 +22,16 @@
       "latitude": 59.6819,
       "longitude": 10.52961,
       "time": "2026-12-05T08:30:00+01:00"
+    },
+    {
+      "navn": "Dulpen",
+      "omrade": "Holmestrand",
+      "temperatur": 4.6,
+      "maltKlokken": "17:34",
+      "locationId": "0-10238",
+      "latitude": 59.49233,
+      "longitude": 10.31529,
+      "time": "2026-12-08T17:34:29+01:00"
     },
     {
       "navn": "Nordre Jarlsberg Brygge",
