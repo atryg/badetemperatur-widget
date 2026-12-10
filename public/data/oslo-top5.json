@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T17:53:41.775Z",
+  "generatedAt": "2026-12-10T07:35:58.574Z",
   "cityKey": "oslo",
   "cityName": "Oslo",
   "municipalities": [
@@ -15,17 +15,17 @@
   ],
   "limit": 5,
   "source": "Badetemperaturer levert av Yr",
-  "updatedAt": "2026-12-09T18:00:00+01:00",
+  "updatedAt": "2026-12-10T08:00:00+01:00",
   "items": [
     {
       "navn": "Konglungøya",
       "omrade": "Asker",
-      "temperatur": 6.125,
-      "maltKlokken": "18:00",
+      "temperatur": 5.6875,
+      "maltKlokken": "08:00",
       "locationId": "1-2313172",
       "latitude": 59.83932,
       "longitude": 10.51272,
-      "time": "2026-12-09T18:00:00+01:00"
+      "time": "2026-12-10T08:00:00+01:00"
     },
     {
       "navn": "Sætre",
