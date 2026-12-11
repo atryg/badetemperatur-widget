@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T07:35:58.574Z",
+  "generatedAt": "2026-12-11T20:48:08.677Z",
   "cityKey": "oslo",
   "cityName": "Oslo",
   "municipalities": [
@@ -15,28 +15,8 @@
   ],
   "limit": 5,
   "source": "Badetemperaturer levert av Yr",
-  "updatedAt": "2026-12-10T08:00:00+01:00",
+  "updatedAt": "2026-12-11T21:00:00+01:00",
   "items": [
-    {
-      "navn": "Konglungøya",
-      "omrade": "Asker",
-      "temperatur": 5.6875,
-      "maltKlokken": "08:00",
-      "locationId": "1-2313172",
-      "latitude": 59.83932,
-      "longitude": 10.51272,
-      "time": "2026-12-10T08:00:00+01:00"
-    },
-    {
-      "navn": "Sætre",
-      "omrade": "Asker",
-      "temperatur": 5,
-      "maltKlokken": "08:30",
-      "locationId": "1-59792",
-      "latitude": 59.6819,
-      "longitude": 10.52961,
-      "time": "2026-12-05T08:30:00+01:00"
-    },
     {
       "navn": "Tjuvholmen",
       "omrade": "Oslo",
@@ -48,14 +28,14 @@
       "time": "2026-12-07T19:16:00+01:00"
     },
     {
-      "navn": "Sørenga sjøbad",
-      "omrade": "Oslo",
-      "temperatur": 3.8,
-      "maltKlokken": "12:32",
-      "locationId": "10-1088746",
-      "latitude": 59.90118,
-      "longitude": 10.75123,
-      "time": "2026-12-06T12:32:00+01:00"
+      "navn": "Konglungøya",
+      "omrade": "Asker",
+      "temperatur": 4.4375,
+      "maltKlokken": "21:00",
+      "locationId": "1-2313172",
+      "latitude": 59.83932,
+      "longitude": 10.51272,
+      "time": "2026-12-11T21:00:00+01:00"
     },
     {
       "navn": "Rolfsbukta",
@@ -66,6 +46,26 @@
       "latitude": 59.89294,
       "longitude": 10.63355,
       "time": "2026-12-08T09:40:00+01:00"
+    },
+    {
+      "navn": "Nordstrand bad",
+      "omrade": "Oslo",
+      "temperatur": 3,
+      "maltKlokken": "15:39",
+      "locationId": "11-6659",
+      "latitude": 59.86655,
+      "longitude": 10.78325,
+      "time": "2026-12-11T15:39:00+01:00"
+    },
+    {
+      "navn": "Sjøstrand",
+      "omrade": "Asker",
+      "temperatur": 0,
+      "maltKlokken": "09:08",
+      "locationId": "1-73316",
+      "latitude": 59.79751,
+      "longitude": 10.49165,
+      "time": "2026-12-11T09:08:00+01:00"
     }
   ]
 }

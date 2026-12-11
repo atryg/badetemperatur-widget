@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T07:35:58.574Z",
+  "generatedAt": "2026-12-11T20:48:08.677Z",
   "cityKey": "bergen",
   "cityName": "Bergen",
   "municipalities": [
@@ -7,47 +7,57 @@
   ],
   "limit": 5,
   "source": "Badetemperaturer levert av Yr",
-  "updatedAt": "2026-12-10T07:26:00+01:00",
+  "updatedAt": "2026-12-11T20:56:00+01:00",
   "items": [
     {
       "navn": "Nordnes Sjøbad hovedbasseng",
       "omrade": "Bergen",
-      "temperatur": 35.65999984741211,
-      "maltKlokken": "07:26",
+      "temperatur": 32.84000015258789,
+      "maltKlokken": "20:56",
       "locationId": "0-10120",
       "latitude": 60.39896,
       "longitude": 5.30244,
-      "time": "2026-12-10T07:26:00+01:00"
+      "time": "2026-12-11T20:56:00+01:00"
     },
     {
       "navn": "Nordnes Sjøbad barnebasseng",
       "omrade": "Bergen",
-      "temperatur": 32.75,
-      "maltKlokken": "07:26",
+      "temperatur": 29.959999084472656,
+      "maltKlokken": "20:56",
       "locationId": "0-10121",
       "latitude": 60.39868,
       "longitude": 5.30321,
-      "time": "2026-12-10T07:26:00+01:00"
-    },
-    {
-      "navn": "Helleneset",
-      "omrade": "Bergen",
-      "temperatur": 8,
-      "maltKlokken": "12:01",
-      "locationId": "1-92312",
-      "latitude": 60.43513,
-      "longitude": 5.27953,
-      "time": "2026-12-06T12:01:00+01:00"
+      "time": "2026-12-11T20:56:00+01:00"
     },
     {
       "navn": "Nordnes Park og Sjøbad",
       "omrade": "Bergen",
-      "temperatur": 6.239999771118164,
-      "maltKlokken": "07:26",
+      "temperatur": 5.734999656677246,
+      "maltKlokken": "20:56",
       "locationId": "1-2829038",
       "latitude": 60.39904,
       "longitude": 5.30262,
-      "time": "2026-12-10T07:26:00+01:00"
+      "time": "2026-12-11T20:56:00+01:00"
+    },
+    {
+      "navn": "Laugaren Badstu",
+      "omrade": "Bergen",
+      "temperatur": 5.1,
+      "maltKlokken": "20:33",
+      "locationId": "0-10261",
+      "latitude": 60.39509,
+      "longitude": 5.30971,
+      "time": "2026-12-11T20:33:43+01:00"
+    },
+    {
+      "navn": "Nordåsvatnet",
+      "omrade": "Bergen",
+      "temperatur": 2,
+      "maltKlokken": "09:00",
+      "locationId": "1-92769",
+      "latitude": 60.31977,
+      "longitude": 5.31004,
+      "time": "2026-12-10T09:00:00+01:00"
     }
   ]
 }

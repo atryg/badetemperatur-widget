@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T07:35:58.574Z",
+  "generatedAt": "2026-12-11T20:48:08.677Z",
   "cityKey": "trondheim",
   "cityName": "Trondheim",
   "municipalities": [
@@ -7,27 +7,5 @@
   ],
   "limit": 5,
   "source": "Badetemperaturer levert av Yr",
-  "updatedAt": "2026-12-05T10:09:46+01:00",
-  "items": [
-    {
-      "navn": "Fagerheimbukta",
-      "omrade": "Trondheim",
-      "temperatur": 5,
-      "maltKlokken": "10:09",
-      "locationId": "0-10091",
-      "latitude": 63.44832,
-      "longitude": 10.46654,
-      "time": "2026-12-05T10:09:46+01:00"
-    },
-    {
-      "navn": "Grilstad Marina",
-      "omrade": "Trondheim",
-      "temperatur": 4.4,
-      "maltKlokken": "10:09",
-      "locationId": "0-10104",
-      "latitude": 63.43624,
-      "longitude": 10.51306,
-      "time": "2026-12-05T10:09:24+01:00"
-    }
-  ]
+  "items": []
 }
