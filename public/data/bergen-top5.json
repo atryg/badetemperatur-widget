@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T11:01:25.319Z",
+  "generatedAt": "2026-12-13T19:01:33.527Z",
   "cityKey": "bergen",
   "cityName": "Bergen",
   "municipalities": [
@@ -7,57 +7,57 @@
   ],
   "limit": 5,
   "source": "Badetemperaturer levert av Yr",
-  "updatedAt": "2026-12-12T10:56:00+01:00",
+  "updatedAt": "2026-12-13T18:56:00+01:00",
   "items": [
     {
       "navn": "Nordnes Sjøbad hovedbasseng",
       "omrade": "Bergen",
-      "temperatur": 32.07999801635742,
-      "maltKlokken": "10:56",
+      "temperatur": 32.290000915527344,
+      "maltKlokken": "18:56",
       "locationId": "0-10120",
       "latitude": 60.39896,
       "longitude": 5.30244,
-      "time": "2026-12-12T10:56:00+01:00"
+      "time": "2026-12-13T18:56:00+01:00"
     },
     {
       "navn": "Nordnes Sjøbad barnebasseng",
       "omrade": "Bergen",
-      "temperatur": 29.1299991607666,
-      "maltKlokken": "10:56",
+      "temperatur": 29.959999084472656,
+      "maltKlokken": "18:56",
       "locationId": "0-10121",
       "latitude": 60.39868,
       "longitude": 5.30321,
-      "time": "2026-12-12T10:56:00+01:00"
+      "time": "2026-12-13T18:56:00+01:00"
     },
     {
       "navn": "Nordnes Park og Sjøbad",
       "omrade": "Bergen",
-      "temperatur": 6.670000076293945,
-      "maltKlokken": "10:56",
+      "temperatur": 6.25,
+      "maltKlokken": "18:56",
       "locationId": "1-2829038",
       "latitude": 60.39904,
       "longitude": 5.30262,
-      "time": "2026-12-12T10:56:00+01:00"
+      "time": "2026-12-13T18:56:00+01:00"
     },
     {
       "navn": "Laugaren Badstu",
       "omrade": "Bergen",
-      "temperatur": 4.6,
-      "maltKlokken": "10:33",
+      "temperatur": 5.7,
+      "maltKlokken": "18:33",
       "locationId": "0-10261",
       "latitude": 60.39509,
       "longitude": 5.30971,
-      "time": "2026-12-12T10:33:43+01:00"
+      "time": "2026-12-13T18:33:42+01:00"
     },
     {
-      "navn": "Nordåsvatnet",
+      "navn": "Sydnes",
       "omrade": "Bergen",
-      "temperatur": 2,
-      "maltKlokken": "09:00",
-      "locationId": "1-92769",
-      "latitude": 60.31977,
-      "longitude": 5.31004,
-      "time": "2026-12-10T09:00:00+01:00"
+      "temperatur": 3.1,
+      "maltKlokken": "13:17",
+      "locationId": "1-92499",
+      "latitude": 60.3908,
+      "longitude": 5.31156,
+      "time": "2026-12-13T13:17:00+01:00"
     }
   ]
 }

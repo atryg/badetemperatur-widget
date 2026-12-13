@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T11:01:25.319Z",
+  "generatedAt": "2026-12-13T19:01:33.527Z",
   "cityKey": "stavanger-sandnes",
   "cityName": "Stavanger/Sandnes",
   "municipalities": [
@@ -10,27 +10,17 @@
   ],
   "limit": 5,
   "source": "Badetemperaturer levert av Yr",
-  "updatedAt": "2026-12-12T11:38:52+01:00",
+  "updatedAt": "2026-12-13T19:38:33+01:00",
   "items": [
     {
       "navn": "Høleneset",
       "omrade": "Sandnes",
-      "temperatur": 8.5,
-      "maltKlokken": "11:38",
+      "temperatur": 8.9,
+      "maltKlokken": "19:38",
       "locationId": "1-2294055",
       "latitude": 58.90044,
       "longitude": 6.01072,
-      "time": "2026-12-12T11:38:52+01:00"
-    },
-    {
-      "navn": "Grønnavigå",
-      "omrade": "Stavanger",
-      "temperatur": 8,
-      "maltKlokken": "12:55",
-      "locationId": "0-10001",
-      "latitude": 58.98805,
-      "longitude": 5.73906,
-      "time": "2026-12-08T12:55:00+01:00"
+      "time": "2026-12-13T19:38:33+01:00"
     },
     {
       "navn": "Roaldsøy",
@@ -51,6 +41,16 @@
       "latitude": 58.87608,
       "longitude": 5.59111,
       "time": "2026-12-12T08:30:00+01:00"
+    },
+    {
+      "navn": "Nedre Tastasjøen",
+      "omrade": "Stavanger",
+      "temperatur": 7.2,
+      "maltKlokken": "10:06",
+      "locationId": "1-2887295",
+      "latitude": 58.98905,
+      "longitude": 5.70076,
+      "time": "2026-12-13T10:06:00+01:00"
     },
     {
       "navn": "Sjøbadet",
