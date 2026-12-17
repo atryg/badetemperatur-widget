@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T10:56:31.125Z",
+  "generatedAt": "2026-12-17T17:12:25.691Z",
   "cityKey": "oslo",
   "cityName": "Oslo",
   "municipalities": [
@@ -15,7 +15,7 @@
   ],
   "limit": 5,
   "source": "Badetemperaturer levert av Yr",
-  "updatedAt": "2026-12-17T11:00:00+01:00",
+  "updatedAt": "2026-12-17T17:31:00+01:00",
   "items": [
     {
       "navn": "Sørenga sjøbad",
@@ -30,12 +30,12 @@
     {
       "navn": "Tjuvholmen",
       "omrade": "Oslo",
-      "temperatur": 5,
-      "maltKlokken": "00:15",
+      "temperatur": 4.5,
+      "maltKlokken": "17:31",
       "locationId": "1-2254113",
       "latitude": 59.90713,
       "longitude": 10.72218,
-      "time": "2026-12-17T00:15:00+01:00"
+      "time": "2026-12-17T17:31:00+01:00"
     },
     {
       "navn": "Bakkestranda",
@@ -50,12 +50,12 @@
     {
       "navn": "Konglungøya",
       "omrade": "Asker",
-      "temperatur": 3.4375,
-      "maltKlokken": "11:00",
+      "temperatur": 3.75,
+      "maltKlokken": "17:00",
       "locationId": "1-2313172",
       "latitude": 59.83932,
       "longitude": 10.51272,
-      "time": "2026-12-17T11:00:00+01:00"
+      "time": "2026-12-17T17:00:00+01:00"
     },
     {
       "navn": "Sjøstrand",
