@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T17:12:25.691Z",
+  "generatedAt": "2026-12-17T21:11:14.633Z",
   "cityKey": "drammen",
   "cityName": "Drammen",
   "municipalities": [
@@ -11,7 +11,7 @@
   ],
   "limit": 5,
   "source": "Badetemperaturer levert av Yr",
-  "updatedAt": "2026-12-17T17:50:12+01:00",
+  "updatedAt": "2026-12-17T21:52:48+01:00",
   "items": [
     {
       "navn": "Bakkestranda",
@@ -24,24 +24,24 @@
       "time": "2026-12-13T12:30:00+01:00"
     },
     {
-      "navn": "Konglungøya",
-      "omrade": "Asker",
-      "temperatur": 3.75,
-      "maltKlokken": "17:00",
-      "locationId": "1-2313172",
-      "latitude": 59.83932,
-      "longitude": 10.51272,
-      "time": "2026-12-17T17:00:00+01:00"
-    },
-    {
       "navn": "Dulpen",
       "omrade": "Holmestrand",
-      "temperatur": 3.6,
-      "maltKlokken": "17:50",
+      "temperatur": 3.8,
+      "maltKlokken": "21:52",
       "locationId": "0-10238",
       "latitude": 59.49233,
       "longitude": 10.31529,
-      "time": "2026-12-17T17:50:12+01:00"
+      "time": "2026-12-17T21:52:48+01:00"
+    },
+    {
+      "navn": "Konglungøya",
+      "omrade": "Asker",
+      "temperatur": 2.5625,
+      "maltKlokken": "21:00",
+      "locationId": "1-2313172",
+      "latitude": 59.83932,
+      "longitude": 10.51272,
+      "time": "2026-12-17T21:00:00+01:00"
     },
     {
       "navn": "Hagemannsparken",
