@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T09:59:53.126Z",
+  "generatedAt": "2026-12-19T15:27:36.852Z",
   "cityKey": "stavanger-sandnes",
   "cityName": "Stavanger/Sandnes",
   "municipalities": [
@@ -10,27 +10,37 @@
   ],
   "limit": 5,
   "source": "Badetemperaturer levert av Yr",
-  "updatedAt": "2026-12-19T10:37:07+01:00",
+  "updatedAt": "2026-12-19T16:17:03+01:00",
   "items": [
     {
       "navn": "Høleneset",
       "omrade": "Sandnes",
-      "temperatur": 9.5,
-      "maltKlokken": "10:37",
+      "temperatur": 9.4,
+      "maltKlokken": "16:17",
       "locationId": "1-2294055",
       "latitude": 58.90044,
       "longitude": 6.01072,
-      "time": "2026-12-19T10:37:07+01:00"
+      "time": "2026-12-19T16:17:03+01:00"
+    },
+    {
+      "navn": "Nedre Tastasjøen",
+      "omrade": "Stavanger",
+      "temperatur": 8.2,
+      "maltKlokken": "13:01",
+      "locationId": "1-2887295",
+      "latitude": 58.98905,
+      "longitude": 5.70076,
+      "time": "2026-12-19T13:01:00+01:00"
     },
     {
       "navn": "Frøylandsvatnet",
       "omrade": "Sandnes",
       "temperatur": 3.5625,
-      "maltKlokken": "10:24",
+      "maltKlokken": "12:24",
       "locationId": "1-15979",
       "latitude": 58.9147,
       "longitude": 5.86065,
-      "time": "2026-12-19T10:24:51+01:00"
+      "time": "2026-12-19T12:24:46+01:00"
     }
   ]
 }
