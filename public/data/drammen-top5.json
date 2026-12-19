@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T21:07:43.288Z",
+  "generatedAt": "2026-12-19T09:59:53.126Z",
   "cityKey": "drammen",
   "cityName": "Drammen",
   "municipalities": [
@@ -11,37 +11,27 @@
   ],
   "limit": 5,
   "source": "Badetemperaturer levert av Yr",
-  "updatedAt": "2026-12-18T22:00:00+01:00",
+  "updatedAt": "2026-12-19T10:45:09+01:00",
   "items": [
-    {
-      "navn": "Konglungøya",
-      "omrade": "Asker",
-      "temperatur": 4.6875,
-      "maltKlokken": "22:00",
-      "locationId": "1-2313172",
-      "latitude": 59.83932,
-      "longitude": 10.51272,
-      "time": "2026-12-18T22:00:00+01:00"
-    },
     {
       "navn": "Dulpen",
       "omrade": "Holmestrand",
-      "temperatur": 3.7,
-      "maltKlokken": "21:57",
+      "temperatur": 4.8,
+      "maltKlokken": "10:45",
       "locationId": "0-10238",
       "latitude": 59.49233,
       "longitude": 10.31529,
-      "time": "2026-12-18T21:57:31+01:00"
+      "time": "2026-12-19T10:45:09+01:00"
     },
     {
-      "navn": "Slemmestad brygge",
+      "navn": "Konglungøya",
       "omrade": "Asker",
-      "temperatur": 2.8,
-      "maltKlokken": "10:36",
-      "locationId": "1-2275926",
-      "latitude": 59.78295,
-      "longitude": 10.50096,
-      "time": "2026-12-18T10:36:59+01:00"
+      "temperatur": 3.375,
+      "maltKlokken": "10:00",
+      "locationId": "1-2313172",
+      "latitude": 59.83932,
+      "longitude": 10.51272,
+      "time": "2026-12-19T10:00:00+01:00"
     },
     {
       "navn": "Hagemannsparken",
@@ -52,6 +42,16 @@
       "latitude": 59.4796,
       "longitude": 10.32954,
       "time": "2026-12-18T12:19:00+01:00"
+    },
+    {
+      "navn": "Slemmestad brygge",
+      "omrade": "Asker",
+      "temperatur": 2.6,
+      "maltKlokken": "09:27",
+      "locationId": "1-2275926",
+      "latitude": 59.78295,
+      "longitude": 10.50096,
+      "time": "2026-12-19T09:27:04+01:00"
     },
     {
       "navn": "Sjøstrand",
