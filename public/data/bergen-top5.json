@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T15:41:04.153Z",
+  "generatedAt": "2026-12-20T20:01:38.200Z",
   "cityKey": "bergen",
   "cityName": "Bergen",
   "municipalities": [
@@ -7,47 +7,47 @@
   ],
   "limit": 5,
   "source": "Badetemperaturer levert av Yr",
-  "updatedAt": "2026-12-20T15:56:00+01:00",
+  "updatedAt": "2026-12-20T20:33:43+01:00",
   "items": [
-    {
-      "navn": "Nordnes Sjøbad barnebasseng",
-      "omrade": "Bergen",
-      "temperatur": 32.91999816894531,
-      "maltKlokken": "15:56",
-      "locationId": "0-10121",
-      "latitude": 60.39868,
-      "longitude": 5.30321,
-      "time": "2026-12-20T15:56:00+01:00"
-    },
     {
       "navn": "Nordnes Sjøbad hovedbasseng",
       "omrade": "Bergen",
-      "temperatur": 32.57999801635742,
-      "maltKlokken": "15:56",
+      "temperatur": 35.04999923706055,
+      "maltKlokken": "19:56",
       "locationId": "0-10120",
       "latitude": 60.39896,
       "longitude": 5.30244,
-      "time": "2026-12-20T15:56:00+01:00"
+      "time": "2026-12-20T19:56:00+01:00"
+    },
+    {
+      "navn": "Nordnes Sjøbad barnebasseng",
+      "omrade": "Bergen",
+      "temperatur": 33.709999084472656,
+      "maltKlokken": "19:56",
+      "locationId": "0-10121",
+      "latitude": 60.39868,
+      "longitude": 5.30321,
+      "time": "2026-12-20T19:56:00+01:00"
     },
     {
       "navn": "Nordnes Park og Sjøbad",
       "omrade": "Bergen",
-      "temperatur": 7.019999980926514,
-      "maltKlokken": "15:56",
+      "temperatur": 7.980000019073486,
+      "maltKlokken": "19:56",
       "locationId": "1-2829038",
       "latitude": 60.39904,
       "longitude": 5.30262,
-      "time": "2026-12-20T15:56:00+01:00"
+      "time": "2026-12-20T19:56:00+01:00"
     },
     {
       "navn": "Laugaren Badstu",
       "omrade": "Bergen",
-      "temperatur": 6.1,
-      "maltKlokken": "15:33",
+      "temperatur": 7.3,
+      "maltKlokken": "20:33",
       "locationId": "0-10261",
       "latitude": 60.39509,
       "longitude": 5.30971,
-      "time": "2026-12-20T15:33:43+01:00"
+      "time": "2026-12-20T20:33:43+01:00"
     }
   ]
 }
