@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T10:05:44.874Z",
+  "generatedAt": "2026-12-20T15:41:04.153Z",
   "cityKey": "oslo",
   "cityName": "Oslo",
   "municipalities": [
@@ -15,17 +15,17 @@
   ],
   "limit": 5,
   "source": "Badetemperaturer levert av Yr",
-  "updatedAt": "2026-12-20T10:00:00+01:00",
+  "updatedAt": "2026-12-20T16:00:00+01:00",
   "items": [
     {
       "navn": "Tjuvholmen",
       "omrade": "Oslo",
-      "temperatur": 4.9,
-      "maltKlokken": "11:11",
+      "temperatur": 5.1,
+      "maltKlokken": "13:19",
       "locationId": "1-2254113",
       "latitude": 59.90713,
       "longitude": 10.72218,
-      "time": "2026-12-19T11:11:00+01:00"
+      "time": "2026-12-20T13:19:00+01:00"
     },
     {
       "navn": "Hvervenbukta",
@@ -40,12 +40,12 @@
     {
       "navn": "Konglungøya",
       "omrade": "Asker",
-      "temperatur": 3.5,
-      "maltKlokken": "10:00",
+      "temperatur": 3.4375,
+      "maltKlokken": "16:00",
       "locationId": "1-2313172",
       "latitude": 59.83932,
       "longitude": 10.51272,
-      "time": "2026-12-20T10:00:00+01:00"
+      "time": "2026-12-20T16:00:00+01:00"
     },
     {
       "navn": "Slemmestad brygge",
