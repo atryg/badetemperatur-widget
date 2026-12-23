@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T11:26:59.131Z",
+  "generatedAt": "2026-12-23T18:58:01.574Z",
   "cityKey": "bergen",
   "cityName": "Bergen",
   "municipalities": [
@@ -7,47 +7,47 @@
   ],
   "limit": 5,
   "source": "Badetemperaturer levert av Yr",
-  "updatedAt": "2026-12-23T11:47:00+01:00",
+  "updatedAt": "2026-12-23T19:17:00+01:00",
   "items": [
     {
       "navn": "Nordnes Sjøbad hovedbasseng",
       "omrade": "Bergen",
-      "temperatur": 31.69999885559082,
-      "maltKlokken": "11:47",
+      "temperatur": 34.5,
+      "maltKlokken": "19:17",
       "locationId": "0-10120",
       "latitude": 60.39896,
       "longitude": 5.30244,
-      "time": "2026-12-23T11:47:00+01:00"
+      "time": "2026-12-23T19:17:00+01:00"
     },
     {
       "navn": "Nordnes Sjøbad barnebasseng",
       "omrade": "Bergen",
-      "temperatur": 29.719999313354492,
-      "maltKlokken": "11:47",
+      "temperatur": 31.81999969482422,
+      "maltKlokken": "19:17",
       "locationId": "0-10121",
       "latitude": 60.39868,
       "longitude": 5.30321,
-      "time": "2026-12-23T11:47:00+01:00"
+      "time": "2026-12-23T19:17:00+01:00"
     },
     {
       "navn": "Nordnes Park og Sjøbad",
       "omrade": "Bergen",
-      "temperatur": 9.614999771118164,
-      "maltKlokken": "11:47",
+      "temperatur": 9.484999656677246,
+      "maltKlokken": "19:17",
       "locationId": "1-2829038",
       "latitude": 60.39904,
       "longitude": 5.30262,
-      "time": "2026-12-23T11:47:00+01:00"
+      "time": "2026-12-23T19:17:00+01:00"
     },
     {
       "navn": "Laugaren Badstu",
       "omrade": "Bergen",
-      "temperatur": 9,
-      "maltKlokken": "11:33",
+      "temperatur": 8.8,
+      "maltKlokken": "18:33",
       "locationId": "0-10261",
       "latitude": 60.39509,
       "longitude": 5.30971,
-      "time": "2026-12-23T11:33:44+01:00"
+      "time": "2026-12-23T18:33:43+01:00"
     }
   ]
 }
