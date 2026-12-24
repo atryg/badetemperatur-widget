@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T11:26:43.824Z",
+  "generatedAt": "2026-12-24T18:42:29.092Z",
   "cityKey": "oslo",
   "cityName": "Oslo",
   "municipalities": [
@@ -15,7 +15,7 @@
   ],
   "limit": 5,
   "source": "Badetemperaturer levert av Yr",
-  "updatedAt": "2026-12-24T12:00:00+01:00",
+  "updatedAt": "2026-12-24T19:00:00+01:00",
   "items": [
     {
       "navn": "Tjuvholmen",
@@ -30,12 +30,12 @@
     {
       "navn": "Konglungøya",
       "omrade": "Asker",
-      "temperatur": 3.6875,
-      "maltKlokken": "12:00",
+      "temperatur": 3.875,
+      "maltKlokken": "19:00",
       "locationId": "1-2313172",
       "latitude": 59.83932,
       "longitude": 10.51272,
-      "time": "2026-12-24T12:00:00+01:00"
+      "time": "2026-12-24T19:00:00+01:00"
     },
     {
       "navn": "Bakkestranda",
@@ -56,6 +56,16 @@
       "latitude": 59.79751,
       "longitude": 10.49165,
       "time": "2026-12-21T09:17:00+01:00"
+    },
+    {
+      "navn": "Nøklevannet",
+      "omrade": "Oslo",
+      "temperatur": 2,
+      "maltKlokken": "13:18",
+      "locationId": "1-74028",
+      "latitude": 59.87856,
+      "longitude": 10.87726,
+      "time": "2026-12-24T13:18:00+01:00"
     }
   ]
 }
