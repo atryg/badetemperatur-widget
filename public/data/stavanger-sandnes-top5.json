@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T17:21:55.022Z",
+  "generatedAt": "2026-12-27T22:13:35.832Z",
   "cityKey": "stavanger-sandnes",
   "cityName": "Stavanger/Sandnes",
   "municipalities": [
@@ -10,17 +10,17 @@
   ],
   "limit": 5,
   "source": "Badetemperaturer levert av Yr",
-  "updatedAt": "2026-12-27T17:55:00+01:00",
+  "updatedAt": "2026-12-27T22:54:57+01:00",
   "items": [
     {
       "navn": "Høleneset",
       "omrade": "Sandnes",
-      "temperatur": 8.8,
-      "maltKlokken": "17:55",
+      "temperatur": 8.5,
+      "maltKlokken": "22:54",
       "locationId": "1-2294055",
       "latitude": 58.90044,
       "longitude": 6.01072,
-      "time": "2026-12-27T17:55:00+01:00"
+      "time": "2026-12-27T22:54:57+01:00"
     },
     {
       "navn": "Skolebryggå",
@@ -31,6 +31,16 @@
       "latitude": 58.99478,
       "longitude": 5.75104,
       "time": "2026-12-27T11:25:00+01:00"
+    },
+    {
+      "navn": "Regestranden",
+      "omrade": "Sola",
+      "temperatur": 8,
+      "maltKlokken": "10:30",
+      "locationId": "1-2259517",
+      "latitude": 58.87608,
+      "longitude": 5.59111,
+      "time": "2026-12-27T10:30:00+01:00"
     },
     {
       "navn": "Grønnavigå",
@@ -51,16 +61,6 @@
       "latitude": 58.98905,
       "longitude": 5.70076,
       "time": "2026-12-27T11:24:00+01:00"
-    },
-    {
-      "navn": "Liapynten",
-      "omrade": "Stavanger",
-      "temperatur": 5,
-      "maltKlokken": "12:00",
-      "locationId": "1-15292",
-      "latitude": 58.93375,
-      "longitude": 5.68203,
-      "time": "2026-12-26T12:00:00+01:00"
     }
   ]
 }
