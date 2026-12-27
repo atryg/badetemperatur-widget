@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T11:07:58.371Z",
+  "generatedAt": "2026-12-27T17:21:55.022Z",
   "cityKey": "trondheim",
   "cityName": "Trondheim",
   "municipalities": [
@@ -7,17 +7,5 @@
   ],
   "limit": 5,
   "source": "Badetemperaturer levert av Yr",
-  "updatedAt": "2026-12-22T13:03:16+01:00",
-  "items": [
-    {
-      "navn": "Grilstad Marina",
-      "omrade": "Trondheim",
-      "temperatur": 3.2,
-      "maltKlokken": "13:03",
-      "locationId": "0-10104",
-      "latitude": 63.43624,
-      "longitude": 10.51306,
-      "time": "2026-12-22T13:03:16+01:00"
-    }
-  ]
+  "items": []
 }
