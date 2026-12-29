@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T23:21:14.817Z",
+  "generatedAt": "2026-12-29T12:28:05.235Z",
   "cityKey": "oslo",
   "cityName": "Oslo",
   "municipalities": [
@@ -15,27 +15,17 @@
   ],
   "limit": 5,
   "source": "Badetemperaturer levert av Yr",
-  "updatedAt": "2026-12-29T00:00:00+01:00",
+  "updatedAt": "2026-12-29T13:00:00+01:00",
   "items": [
     {
       "navn": "Konglungøya",
       "omrade": "Asker",
-      "temperatur": 4.75,
-      "maltKlokken": "00:00",
+      "temperatur": 5,
+      "maltKlokken": "13:00",
       "locationId": "1-2313172",
       "latitude": 59.83932,
       "longitude": 10.51272,
-      "time": "2026-12-29T00:00:00+01:00"
-    },
-    {
-      "navn": "Tjuvholmen",
-      "omrade": "Oslo",
-      "temperatur": 4.5,
-      "maltKlokken": "10:15",
-      "locationId": "1-2254113",
-      "latitude": 59.90713,
-      "longitude": 10.72218,
-      "time": "2026-12-24T10:15:00+01:00"
+      "time": "2026-12-29T13:00:00+01:00"
     },
     {
       "navn": "Sørenga sjøbad",
@@ -58,14 +48,24 @@
       "time": "2026-12-27T10:23:00+01:00"
     },
     {
-      "navn": "Bakkestranda",
+      "navn": "Sjøstrand",
       "omrade": "Asker",
       "temperatur": 3.5,
-      "maltKlokken": "10:22",
-      "locationId": "1-2872449",
-      "latitude": 59.53593,
-      "longitude": 10.54034,
-      "time": "2026-12-24T10:22:00+01:00"
+      "maltKlokken": "09:19",
+      "locationId": "1-73316",
+      "latitude": 59.79751,
+      "longitude": 10.49165,
+      "time": "2026-12-29T09:19:00+01:00"
+    },
+    {
+      "navn": "Maudbukta",
+      "omrade": "Asker",
+      "temperatur": 3.4,
+      "maltKlokken": "20:16",
+      "locationId": "1-2235309",
+      "latitude": 59.80756,
+      "longitude": 10.49068,
+      "time": "2026-12-27T20:16:00+01:00"
     }
   ]
 }
