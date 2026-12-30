@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T11:50:47.131Z",
+  "generatedAt": "2026-12-30T23:30:54.435Z",
   "cityKey": "oslo",
   "cityName": "Oslo",
   "municipalities": [
@@ -15,17 +15,17 @@
   ],
   "limit": 5,
   "source": "Badetemperaturer levert av Yr",
-  "updatedAt": "2026-12-30T12:00:00+01:00",
+  "updatedAt": "2026-12-31T00:00:00+01:00",
   "items": [
     {
-      "navn": "Konglungøya",
-      "omrade": "Asker",
-      "temperatur": 4.75,
-      "maltKlokken": "12:00",
-      "locationId": "1-2313172",
-      "latitude": 59.83932,
-      "longitude": 10.51272,
-      "time": "2026-12-30T12:00:00+01:00"
+      "navn": "Tjuvholmen",
+      "omrade": "Oslo",
+      "temperatur": 4.2,
+      "maltKlokken": "15:28",
+      "locationId": "1-2254113",
+      "latitude": 59.90713,
+      "longitude": 10.72218,
+      "time": "2026-12-30T15:28:00+01:00"
     },
     {
       "navn": "Sørenga sjøbad",
@@ -36,6 +36,16 @@
       "latitude": 59.90118,
       "longitude": 10.75123,
       "time": "2026-12-27T13:02:00+01:00"
+    },
+    {
+      "navn": "Konglungøya",
+      "omrade": "Asker",
+      "temperatur": 3.5,
+      "maltKlokken": "00:00",
+      "locationId": "1-2313172",
+      "latitude": 59.83932,
+      "longitude": 10.51272,
+      "time": "2026-12-31T00:00:00+01:00"
     },
     {
       "navn": "Rolfsbukta",
@@ -56,16 +66,6 @@
       "latitude": 59.80756,
       "longitude": 10.49068,
       "time": "2026-12-27T20:16:00+01:00"
-    },
-    {
-      "navn": "Nordstrand bad",
-      "omrade": "Oslo",
-      "temperatur": 3,
-      "maltKlokken": "12:00",
-      "locationId": "11-6659",
-      "latitude": 59.86655,
-      "longitude": 10.78325,
-      "time": "2026-12-27T12:00:00+01:00"
     }
   ]
 }
