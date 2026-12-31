@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T12:16:42.624Z",
+  "generatedAt": "2026-12-31T19:55:05.823Z",
   "cityKey": "drammen",
   "cityName": "Drammen",
   "municipalities": [
@@ -11,17 +11,17 @@
   ],
   "limit": 5,
   "source": "Badetemperaturer levert av Yr",
-  "updatedAt": "2026-12-31T13:00:00+01:00",
+  "updatedAt": "2026-12-31T20:41:30+01:00",
   "items": [
     {
-      "navn": "Konglungøya",
-      "omrade": "Asker",
-      "temperatur": 3.5625,
-      "maltKlokken": "13:00",
-      "locationId": "1-2313172",
-      "latitude": 59.83932,
-      "longitude": 10.51272,
-      "time": "2026-12-31T13:00:00+01:00"
+      "navn": "Dulpen",
+      "omrade": "Holmestrand",
+      "temperatur": 3.6,
+      "maltKlokken": "20:41",
+      "locationId": "0-10238",
+      "latitude": 59.49233,
+      "longitude": 10.31529,
+      "time": "2026-12-31T20:41:30+01:00"
     },
     {
       "navn": "Maudbukta",
@@ -34,14 +34,14 @@
       "time": "2026-12-27T20:16:00+01:00"
     },
     {
-      "navn": "Dulpen",
-      "omrade": "Holmestrand",
-      "temperatur": 2.9,
-      "maltKlokken": "12:55",
-      "locationId": "0-10238",
-      "latitude": 59.49233,
-      "longitude": 10.31529,
-      "time": "2026-12-31T12:55:30+01:00"
+      "navn": "Konglungøya",
+      "omrade": "Asker",
+      "temperatur": 2.75,
+      "maltKlokken": "20:00",
+      "locationId": "1-2313172",
+      "latitude": 59.83932,
+      "longitude": 10.51272,
+      "time": "2026-12-31T20:00:00+01:00"
     },
     {
       "navn": "Nordre Jarlsberg Brygge",
