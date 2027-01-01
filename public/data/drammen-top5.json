@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T19:55:05.823Z",
+  "generatedAt": "2027-01-01T12:45:40.149Z",
   "cityKey": "drammen",
   "cityName": "Drammen",
   "municipalities": [
@@ -11,18 +11,8 @@
   ],
   "limit": 5,
   "source": "Badetemperaturer levert av Yr",
-  "updatedAt": "2026-12-31T20:41:30+01:00",
+  "updatedAt": "2027-01-01T13:33:58+01:00",
   "items": [
-    {
-      "navn": "Dulpen",
-      "omrade": "Holmestrand",
-      "temperatur": 3.6,
-      "maltKlokken": "20:41",
-      "locationId": "0-10238",
-      "latitude": 59.49233,
-      "longitude": 10.31529,
-      "time": "2026-12-31T20:41:30+01:00"
-    },
     {
       "navn": "Maudbukta",
       "omrade": "Asker",
@@ -34,34 +24,44 @@
       "time": "2026-12-27T20:16:00+01:00"
     },
     {
+      "navn": "Dulpen",
+      "omrade": "Holmestrand",
+      "temperatur": 3.3,
+      "maltKlokken": "13:33",
+      "locationId": "0-10238",
+      "latitude": 59.49233,
+      "longitude": 10.31529,
+      "time": "2027-01-01T13:33:58+01:00"
+    },
+    {
       "navn": "Konglungøya",
       "omrade": "Asker",
-      "temperatur": 2.75,
-      "maltKlokken": "20:00",
+      "temperatur": 3.125,
+      "maltKlokken": "13:00",
       "locationId": "1-2313172",
       "latitude": 59.83932,
       "longitude": 10.51272,
-      "time": "2026-12-31T20:00:00+01:00"
+      "time": "2027-01-01T13:00:00+01:00"
     },
     {
-      "navn": "Nordre Jarlsberg Brygge",
-      "omrade": "Holmestrand",
-      "temperatur": 2,
-      "maltKlokken": "09:13",
-      "locationId": "11-17685",
-      "latitude": 59.56648,
-      "longitude": 10.26757,
-      "time": "2026-12-31T09:13:00+01:00"
+      "navn": "Sætre",
+      "omrade": "Asker",
+      "temperatur": 3,
+      "maltKlokken": "10:00",
+      "locationId": "1-59792",
+      "latitude": 59.6819,
+      "longitude": 10.52961,
+      "time": "2026-12-31T10:00:00+01:00"
     },
     {
-      "navn": "Hagemannsparken",
-      "omrade": "Holmestrand",
+      "navn": "Sjøstrand",
+      "omrade": "Asker",
       "temperatur": 2,
-      "maltKlokken": "10:41",
-      "locationId": "2-11998874",
-      "latitude": 59.4796,
-      "longitude": 10.32954,
-      "time": "2026-12-31T10:41:00+01:00"
+      "maltKlokken": "09:00",
+      "locationId": "1-73316",
+      "latitude": 59.79751,
+      "longitude": 10.49165,
+      "time": "2027-01-01T09:00:00+01:00"
     }
   ]
 }
