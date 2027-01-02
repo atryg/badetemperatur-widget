@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T11:26:43.211Z",
+  "generatedAt": "2027-01-02T18:20:31.509Z",
   "cityKey": "drammen",
   "cityName": "Drammen",
   "municipalities": [
@@ -11,17 +11,17 @@
   ],
   "limit": 5,
   "source": "Badetemperaturer levert av Yr",
-  "updatedAt": "2027-01-02T12:11:02+01:00",
+  "updatedAt": "2027-01-02T19:06:13+01:00",
   "items": [
     {
       "navn": "Dulpen",
       "omrade": "Holmestrand",
       "temperatur": 4.5,
-      "maltKlokken": "12:11",
+      "maltKlokken": "19:06",
       "locationId": "0-10238",
       "latitude": 59.49233,
       "longitude": 10.31529,
-      "time": "2027-01-02T12:11:02+01:00"
+      "time": "2027-01-02T19:06:13+01:00"
     },
     {
       "navn": "Sætre",
@@ -37,11 +37,11 @@
       "navn": "Konglungøya",
       "omrade": "Asker",
       "temperatur": 2.875,
-      "maltKlokken": "12:00",
+      "maltKlokken": "19:00",
       "locationId": "1-2313172",
       "latitude": 59.83932,
       "longitude": 10.51272,
-      "time": "2027-01-02T12:00:00+01:00"
+      "time": "2027-01-02T19:00:00+01:00"
     },
     {
       "navn": "Sjøstrand",
